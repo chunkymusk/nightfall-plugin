@@ -1,0 +1,22 @@
+name: Nightfall
+version: '${version}'
+main: dev.nightfall.NightfallPlugin
+api-version: '26.3'
+description: Short horror scenes and jumpscares, shown only to their target.
+authors: [Nightfall]
+
+commands:
+  sc:
+    description: Play a quick scare or a scene on a player, stop it, clean up or reload the config
+    usage: "/sc [scare] [player], /sc scene [name] [player], /sc stop [player], /sc cleanup [radius|all] or /sc reload (scares: mascot, granny, faceless, teacher, plush, crawler; scenes: granny, factory, forest, hospital; no player or @s means yourself)"
+    permission: nightfall.use
+  fnaf:
+    description: Jumpscare a player with the animatronic bear
+    usage: /fnaf [player]
+    aliases: [animatronic]
+    permission: nightfall.use
+
+permissions:
+  nightfall.use:
+    description: Use /sc and /fnaf (the commands are additionally locked to specific player UUIDs)
+    default: op
